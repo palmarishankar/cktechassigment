@@ -1,0 +1,23 @@
+.veg-icon{
+    height:35px;
+    width:40px;
+    background-color: transparent;
+}
+
+.veg-filter {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+.veg-filter button {
+  padding: 8px 15px;
+  margin-right: 10px;
+  border: 1px solid #ccc;
+  background: #f5f5f5;
+  cursor: pointer;
+}
+
+.veg-filter button.active {
+  background: #28a745;
+  color: white;
+}

@@ -1,0 +1,31 @@
+
+
+
+.ingredient-detail {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.back-btn {
+  background: #6c757d;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-bottom: 20px;
+   background-color: transparent;
+    border:none;
+    color:black;
+}
+
+.ingredients-list ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.ingredients-list li {
+  padding: 5px 0;
+  border-bottom: 1px solid #eee;
+}
